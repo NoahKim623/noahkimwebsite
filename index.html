@@ -373,20 +373,20 @@
     width:100%; max-width:1200px;
     padding:clamp(48px,9vh,120px) clamp(28px,5vw,80px) clamp(64px,10vh,130px);
     display:flex; flex-direction:column; align-items:center;
-    gap:clamp(14px,2.2vh,28px);
+    gap:clamp(18px,2.8vh,36px);
   }
   .rk-title{ text-align:center; font-size:clamp(2rem,7.4vw,8.4rem); }
-  .rk-body{ width:100%; display:flex; flex-direction:column; gap:clamp(36px,6vh,72px); margin-top:clamp(16px,3vh,40px); }
-  .rk-sec{ width:100%; display:flex; flex-direction:column; gap:clamp(14px,2vh,24px); }
-  .rk-tag{ margin-bottom:0; }
-  .rk-stats{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(10px,1.4vw,18px); }
+  .rk-body{ width:100%; display:flex; flex-direction:column; gap:clamp(46px,7.4vh,90px); margin-top:clamp(20px,3.6vh,48px); }
+  .rk-sec{ width:100%; display:flex; flex-direction:column; gap:clamp(20px,3vh,34px); }
+  .rk-tag{ margin-bottom:0; text-align:center; }
+  .rk-stats{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(12px,1.8vw,24px); }
   .rk-stat{
     display:flex; flex-direction:column; gap:4px; padding:clamp(12px,1.6vw,20px);
     border:2px solid rgba(255,255,255,.35); border-radius:14px;
     background:rgba(255,255,255,.035); box-shadow:inset 0 0 40px rgba(255,255,255,.04);
     transition:border-color .25s ease, transform .25s cubic-bezier(.2,.8,.25,1);
   }
-  .rk-stat:hover{ border-color:rgba(255,255,255,.85); transform:translateY(-3px); }
+  .rk-stat:hover{ border-color:rgba(255,255,255,.85); }
   .rk-sv{ font-family:var(--display); font-weight:800; font-size:clamp(1.05rem,2vw,1.7rem); letter-spacing:-.02em; }
   .rk-sl{ color:var(--gray); letter-spacing:.2em; text-transform:uppercase; font-size:clamp(.62rem,.85vw,.78rem); }
   .rk-fig{
@@ -395,40 +395,36 @@
     transition:border-color .25s ease;
   }
   .rk-fig:hover{ border-color:rgba(255,255,255,.9); }
+  .rk-fig.rk-photo{ padding:0; }
+  .rk-photo img{ border-radius:12px 12px 0 0; }
+  .rk-photo figcaption{ padding:0 0 12px; }
   .rk-fig a{ display:block; }
   .rk-fig img{ display:block; width:100%; height:auto; }
   .rk-fig figcaption{
-    margin-top:8px; font-family:var(--mono); color:#444; text-align:center;
+    margin-top:12px; font-family:var(--mono); color:#444; text-align:center;
     font-size:clamp(.7rem,.95vw,.85rem); letter-spacing:.02em;
   }
-  .rk-figs{ display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:clamp(12px,1.6vw,22px); align-items:start; }
-  .rk-pair{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(12px,1.6vw,22px); align-items:start; }
-  .rk-figcol{ display:flex; flex-direction:column; gap:clamp(12px,1.6vw,22px); }
-    text-align:left; color:var(--gray); letter-spacing:.16em; text-transform:uppercase;
-    font-weight:600; font-size:clamp(.66rem,.9vw,.78rem);
-    padding:10px 14px; border-bottom:1px solid rgba(255,255,255,.3); vertical-align:bottom;
-    background:rgba(255,255,255,.04);
-  }
-    padding:9px 14px; color:#d4d4d4; vertical-align:top; line-height:1.5;
-    font-size:clamp(.78rem,1.05vw,.92rem); border-bottom:1px solid rgba(255,255,255,.1);
-  }
-  .rk-sheets{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,1.6vw,22px); }
-  .rk-sheet{ display:flex; flex-direction:column; gap:6px; text-decoration:none; color:inherit; }
+  .rk-figs{ display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:clamp(16px,2vw,28px); align-items:start; }
+  .rk-pair{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(16px,2vw,28px); align-items:start; }
+  .rk-figcol{ display:flex; flex-direction:column; gap:clamp(16px,2vw,28px); }
+  .rk-sheets{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(16px,2vw,28px); }
+  .rk-sheet{ display:flex; flex-direction:column; align-items:center; text-align:center; gap:9px; text-decoration:none; color:inherit; }
+  .rk-sheet .rk-sheet-img{ align-self:stretch; }
   .rk-sheet-img{
     display:block; background:#fff; border:2px solid rgba(255,255,255,.5); border-radius:12px;
     padding:6px; overflow:hidden; transition:border-color .25s ease, transform .25s cubic-bezier(.2,.8,.25,1);
   }
-  .rk-sheet:hover .rk-sheet-img, .rk-sheet:focus-visible .rk-sheet-img{ border-color:rgba(255,255,255,.95); transform:translateY(-3px); }
+  .rk-sheet:hover .rk-sheet-img, .rk-sheet:focus-visible .rk-sheet-img{ border-color:rgba(255,255,255,.95); box-shadow:0 0 22px rgba(255,255,255,.22); }
   .rk-sheet-img img{ display:block; width:100%; height:auto; }
   .rk-sheet-cap{ font-family:var(--display); font-weight:800; font-size:clamp(.8rem,1.1vw,1rem); letter-spacing:.04em; }
   .rk-sheet-name{ color:rgba(255,255,255,.65); font-size:clamp(.72rem,.95vw,.85rem); }
-  .rk-dls{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:clamp(10px,1.4vw,18px); }
+  .rk-dls{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:clamp(14px,1.8vw,24px); }
   .rk-dl{
     display:flex; flex-direction:column; gap:4px; padding:clamp(12px,1.4vw,18px);
     border:2px solid var(--white); border-radius:14px; text-decoration:none; color:var(--white);
     transition:background .22s ease, color .22s ease, transform .26s cubic-bezier(.2,.8,.25,1);
   }
-  .rk-dl:hover, .rk-dl:focus-visible{ background:var(--white); color:#000; transform:scale(1.03); }
+  .rk-dl:hover, .rk-dl:focus-visible{ background:var(--white); color:#000; }
   .rk-dl:focus-visible{ outline:2px solid #fff; outline-offset:6px; }
   .rk-dl-name{ font-family:var(--display); font-weight:700; font-size:clamp(.74rem,1vw,.9rem); letter-spacing:.03em; line-height:1.3; }
   .rk-dl-sub{ font-size:clamp(.68rem,.9vw,.8rem); opacity:.7; }
@@ -1363,7 +1359,7 @@
           <div class="project-item"><div class="project-box"><span class="proj-num">1</span></div><p class="project-label">URC 2027 ROVER</p></div>
           <div class="project-item"><div class="project-box"><span class="proj-num">2</span></div><p class="project-label">3D AUXETIC METAMATERIALS</p></div>
           <div class="project-item"><div class="project-box"><span class="proj-num">3</span></div><p class="project-label">8 BIT CPU</p></div>
-          <div class="project-item is-link" id="rocketItem" role="button" tabindex="0" aria-label="Open the Amateur Rocket project"><div class="project-box has-img"><img src="assets/rocket/render.jpg" alt="NK-L3-1 rocket" /></div><p class="project-label">AMATEUR ROCKET</p></div>
+          <div class="project-item is-link" id="rocketItem" role="button" tabindex="0" aria-label="Open the Amateur Rocket project"><div class="project-box has-img"><img src="assets/rocket/photo-thumb.jpg" alt="Amateur rocket test model" /></div><p class="project-label">AMATEUR ROCKET</p></div>
           <div class="project-item"><div class="project-box"><span class="proj-num">5</span></div><p class="project-label">CUSTOM COMPUTER</p></div>
           <div class="project-item"><div class="project-box"><span class="proj-num">6</span></div><p class="project-label">6</p></div>
           <div class="project-item"><div class="project-box"><span class="proj-num">7</span></div><p class="project-label">7</p></div>
@@ -1420,7 +1416,7 @@
         <p class="about-tag">// PORTFOLIO</p>
         <h2 class="about-title rk-title">AMATEUR ROCKET</h2>
         <p class="year-sub">NK-L3-1 // Tripoli Level 3</p>
-        <div class="rk-body"><figure class="rk-fig "><a href="assets/rocket/render.jpg" target="_blank" rel="noopener"><img src="assets/rocket/render.jpg" alt="NK-L3-1 rocket render" loading="lazy" /></a><figcaption>NK-L3-1</figcaption></figure><div class="rk-stats"><div class="rk-stat"><span class="rk-sv">M1400</span><span class="rk-sl">Motor</span></div><div class="rk-stat"><span class="rk-sv">8,743 ft</span><span class="rk-sl">Apogee</span></div><div class="rk-stat"><span class="rk-sv">910 ft/s</span><span class="rk-sl">Max speed</span></div><div class="rk-stat"><span class="rk-sv">116.2 in</span><span class="rk-sl">Length</span></div><div class="rk-stat"><span class="rk-sv">40.1 lb</span><span class="rk-sl">Liftoff</span></div><div class="rk-stat"><span class="rk-sv">2.18 cal</span><span class="rk-sl">Stability</span></div><div class="rk-stat"><span class="rk-sv">88 ft/s</span><span class="rk-sl">Rail exit</span></div><div class="rk-stat"><span class="rk-sv">17.5 ft/s</span><span class="rk-sl">Landing</span></div></div><section class="rk-sec"><p class="about-tag rk-tag">// DRAWINGS</p><div class="rk-sheets"><a class="rk-sheet" href="assets/rocket/sheet-1.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-1.jpg" alt="Sheet 1: General assembly" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 1</span><span class="rk-sheet-name">General assembly</span></a><a class="rk-sheet" href="assets/rocket/sheet-2.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-2.jpg" alt="Sheet 2: Nose and upper airframe" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 2</span><span class="rk-sheet-name">Nose and upper airframe</span></a><a class="rk-sheet" href="assets/rocket/sheet-3.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-3.jpg" alt="Sheet 3: Av-bay" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 3</span><span class="rk-sheet-name">Av-bay</span></a><a class="rk-sheet" href="assets/rocket/sheet-4.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-4.jpg" alt="Sheet 4: Lower airframe and fin can" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 4</span><span class="rk-sheet-name">Lower airframe and fin can</span></a><a class="rk-sheet" href="assets/rocket/sheet-5.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-5.jpg" alt="Sheet 5: Fin" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 5</span><span class="rk-sheet-name">Fin</span></a><a class="rk-sheet" href="assets/rocket/sheet-6.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-6.jpg" alt="Sheet 6: Rings and bulkheads" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 6</span><span class="rk-sheet-name">Rings and bulkheads</span></a><a class="rk-sheet" href="assets/rocket/sheet-7.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-7.jpg" alt="Sheet 7: Recovery wiring" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 7</span><span class="rk-sheet-name">Recovery wiring</span></a></div></section><section class="rk-sec"><p class="about-tag rk-tag">// SIMULATION</p><div class="rk-figs"><figure class="rk-fig "><a href="assets/rocket/flight-profile.jpg" target="_blank" rel="noopener"><img src="assets/rocket/flight-profile.jpg" alt="Flight profile plots" loading="lazy" /></a><figcaption>Flight profile</figcaption></figure><div class="rk-figcol"><figure class="rk-fig "><a href="assets/rocket/thrust.jpg" target="_blank" rel="noopener"><img src="assets/rocket/thrust.jpg" alt="Thrust and ascent plots" loading="lazy" /></a><figcaption>Thrust and ascent</figcaption></figure><figure class="rk-fig "><a href="assets/rocket/stability.jpg" target="_blank" rel="noopener"><img src="assets/rocket/stability.jpg" alt="Stability plot" loading="lazy" /></a><figcaption>Stability</figcaption></figure></div></div><div class="rk-pair"><figure class="rk-fig "><a href="assets/rocket/wind.jpg" target="_blank" rel="noopener"><img src="assets/rocket/wind.jpg" alt="Wind case plots" loading="lazy" /></a><figcaption>Wind cases</figcaption></figure><figure class="rk-fig "><a href="assets/rocket/descent.jpg" target="_blank" rel="noopener"><img src="assets/rocket/descent.jpg" alt="Descent plots" loading="lazy" /></a><figcaption>Descent</figcaption></figure></div></section><section class="rk-sec"><p class="about-tag rk-tag">// FILES</p><div class="rk-dls"><a class="rk-dl" href="assets/rocket/NK_L3_Design_Document.pdf" download><span class="rk-dl-name">Design document</span><span class="rk-dl-sub">PDF</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Dimensioned_Drawings.pdf" download><span class="rk-dl-name">Drawings</span><span class="rk-dl-sub">PDF</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Rocket.ork" download><span class="rk-dl-name">OpenRocket model</span><span class="rk-dl-sub">.ork</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Rocket.step" download><span class="rk-dl-name">CAD model</span><span class="rk-dl-sub">STEP</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Rocket_Fusion.zip" download><span class="rk-dl-name">Fusion 360 script</span><span class="rk-dl-sub">.zip</span></a><a class="rk-dl" href="assets/rocket/NK_L3_BOM.csv" download><span class="rk-dl-name">Bill of materials</span><span class="rk-dl-sub">CSV</span></a></div></section></div>
+        <div class="rk-body"><figure class="rk-fig rk-photo"><a href="assets/rocket/photo.jpg" target="_blank" rel="noopener"><img src="assets/rocket/photo.jpg" alt="Amateur rocket test model" /></a><figcaption>Test model</figcaption></figure><figure class="rk-fig"><a href="assets/rocket/render.jpg" target="_blank" rel="noopener"><img src="assets/rocket/render.jpg" alt="NK-L3-1 rocket render" loading="lazy" /></a><figcaption>NK-L3-1 design</figcaption></figure><div class="rk-stats"><div class="rk-stat"><span class="rk-sv">M1400</span><span class="rk-sl">Motor</span></div><div class="rk-stat"><span class="rk-sv">8,743 ft</span><span class="rk-sl">Apogee</span></div><div class="rk-stat"><span class="rk-sv">910 ft/s</span><span class="rk-sl">Max speed</span></div><div class="rk-stat"><span class="rk-sv">116.2 in</span><span class="rk-sl">Length</span></div><div class="rk-stat"><span class="rk-sv">40.1 lb</span><span class="rk-sl">Liftoff</span></div><div class="rk-stat"><span class="rk-sv">2.18 cal</span><span class="rk-sl">Stability</span></div><div class="rk-stat"><span class="rk-sv">88 ft/s</span><span class="rk-sl">Rail exit</span></div><div class="rk-stat"><span class="rk-sv">17.5 ft/s</span><span class="rk-sl">Landing</span></div></div><section class="rk-sec"><p class="about-tag rk-tag">// DRAWINGS</p><div class="rk-sheets"><a class="rk-sheet" href="assets/rocket/sheet-1.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-1.jpg" alt="Sheet 1: General assembly" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 1</span><span class="rk-sheet-name">General assembly</span></a><a class="rk-sheet" href="assets/rocket/sheet-2.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-2.jpg" alt="Sheet 2: Nose and upper airframe" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 2</span><span class="rk-sheet-name">Nose and upper airframe</span></a><a class="rk-sheet" href="assets/rocket/sheet-3.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-3.jpg" alt="Sheet 3: Av-bay" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 3</span><span class="rk-sheet-name">Av-bay</span></a><a class="rk-sheet" href="assets/rocket/sheet-4.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-4.jpg" alt="Sheet 4: Lower airframe and fin can" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 4</span><span class="rk-sheet-name">Lower airframe and fin can</span></a><a class="rk-sheet" href="assets/rocket/sheet-5.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-5.jpg" alt="Sheet 5: Fin" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 5</span><span class="rk-sheet-name">Fin</span></a><a class="rk-sheet" href="assets/rocket/sheet-6.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-6.jpg" alt="Sheet 6: Rings and bulkheads" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 6</span><span class="rk-sheet-name">Rings and bulkheads</span></a><a class="rk-sheet" href="assets/rocket/sheet-7.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-7.jpg" alt="Sheet 7: Recovery wiring" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 7</span><span class="rk-sheet-name">Recovery wiring</span></a></div></section><section class="rk-sec"><p class="about-tag rk-tag">// SIMULATION</p><div class="rk-figs"><figure class="rk-fig "><a href="assets/rocket/flight-profile.jpg" target="_blank" rel="noopener"><img src="assets/rocket/flight-profile.jpg" alt="Flight profile plots" loading="lazy" /></a><figcaption>Flight profile</figcaption></figure><div class="rk-figcol"><figure class="rk-fig "><a href="assets/rocket/thrust.jpg" target="_blank" rel="noopener"><img src="assets/rocket/thrust.jpg" alt="Thrust and ascent plots" loading="lazy" /></a><figcaption>Thrust and ascent</figcaption></figure><figure class="rk-fig "><a href="assets/rocket/stability.jpg" target="_blank" rel="noopener"><img src="assets/rocket/stability.jpg" alt="Stability plot" loading="lazy" /></a><figcaption>Stability</figcaption></figure></div></div><div class="rk-pair"><figure class="rk-fig "><a href="assets/rocket/wind.jpg" target="_blank" rel="noopener"><img src="assets/rocket/wind.jpg" alt="Wind case plots" loading="lazy" /></a><figcaption>Wind cases</figcaption></figure><figure class="rk-fig "><a href="assets/rocket/descent.jpg" target="_blank" rel="noopener"><img src="assets/rocket/descent.jpg" alt="Descent plots" loading="lazy" /></a><figcaption>Descent</figcaption></figure></div></section><section class="rk-sec"><p class="about-tag rk-tag">// FILES</p><div class="rk-dls"><a class="rk-dl" href="assets/rocket/NK_L3_Design_Document.pdf" download><span class="rk-dl-name">Design document</span><span class="rk-dl-sub">PDF</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Dimensioned_Drawings.pdf" download><span class="rk-dl-name">Drawings</span><span class="rk-dl-sub">PDF</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Rocket.ork" download><span class="rk-dl-name">OpenRocket model</span><span class="rk-dl-sub">.ork</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Rocket.step" download><span class="rk-dl-name">CAD model</span><span class="rk-dl-sub">STEP</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Rocket_Fusion.zip" download><span class="rk-dl-name">Fusion 360 script</span><span class="rk-dl-sub">.zip</span></a><a class="rk-dl" href="assets/rocket/NK_L3_BOM.csv" download><span class="rk-dl-name">Bill of materials</span><span class="rk-dl-sub">CSV</span></a></div></section></div>
       </div>
     </div>
   </section>
