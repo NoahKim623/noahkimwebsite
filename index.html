@@ -569,7 +569,23 @@
     width:clamp(22px,2.1vw,30px); height:clamp(22px,2.1vw,30px);
     flex:0 0 auto; color:#fff;
   }
-  .contact-right{ display:flex; flex:0 0 auto; }
+  .contact-right{ display:flex; flex:0 0 auto; position:relative; }
+  .cf-block{
+    position:absolute; inset:0; z-index:3; border-radius:18px;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:clamp(14px,2.4vh,24px); text-align:center;
+    background:rgba(0,0,0,.88);
+    -webkit-backdrop-filter:blur(5px); backdrop-filter:blur(5px);
+    border:1.5px solid rgba(255,255,255,.5);
+  }
+  .cf-block img{
+    width:clamp(112px,13vw,184px); height:auto; image-rendering:pixelated;
+    filter:drop-shadow(0 0 22px rgba(255,0,0,.35));
+  }
+  .cf-block p{
+    margin:0; color:#ff1f1f; font-family:var(--display); font-weight:800;
+    font-size:clamp(1.05rem,1.7vw,1.6rem); letter-spacing:.14em; text-transform:uppercase;
+  }
   .contact-form{
     width:clamp(320px,42vw,560px); max-width:100%;
     background:rgba(255,255,255,.05);
@@ -828,7 +844,8 @@
     .shield{ width:clamp(120px,34vw,190px); }
     .about-title{ font-size:clamp(2.4rem,18vw,5.5rem); }
     .projects-grid{ grid-template-columns:repeat(2,1fr); }
-    .contact-wrap{ flex-direction:column; align-items:center; gap:40px; }
+    .contact-wrap{ flex-direction:column; flex-wrap:nowrap; align-items:center; justify-content:flex-start; justify-content:safe center; gap:40px; }
+    .contact-left,.contact-right{ flex-shrink:0; }
     .flight-grid{ grid-template-columns:1fr; gap:24px; justify-items:center; }
     .flight-text{ order:-1; }
     .img-col{ flex-direction:row; gap:18px; }
@@ -1485,7 +1502,7 @@
         </button>
       </div>
       <div class="contact-right">
-        <form class="contact-form" id="contactForm" novalidate>
+        <form class="contact-form" id="contactForm" novalidate inert>
           <label class="cf-field">
             <span class="cf-label">Your Name <span class="req">*</span></span>
             <input type="text" name="name" autocomplete="name" required>
@@ -1500,6 +1517,7 @@
           </label>
           <button type="submit" class="send-btn">SEND MESSAGE</button>
         </form>
+        <div class="cf-block" role="img" aria-label="Under construction: the message form is unavailable"><img src="assets/barrier.png" alt="" /><p>Under construction</p></div>
       </div>
     </div>
   </section>
