@@ -278,6 +278,16 @@
     transition:border-color .25s ease, transform .25s cubic-bezier(.2,.8,.25,1);
   }
   .project-box:hover{ border-color:rgba(255,255,255,.85); transform:translateY(-4px); }
+  .project-item{ display:flex; flex-direction:column; align-items:center; gap:14px; min-width:0; }
+  .project-item .project-box{ width:100%; }
+  .project-item:hover .project-box{ border-color:rgba(255,255,255,.85); transform:translateY(-4px); }
+  .project-label{
+    margin:0; text-align:center; width:100%;
+    font-family:var(--display); font-weight:700; letter-spacing:.08em;
+    font-size:clamp(.72rem,1.05vw,.95rem); line-height:1.3;
+    color:rgba(255,255,255,.85); text-transform:uppercase;
+    user-select:none;
+  }
   .proj-num{
     font-family:var(--display); font-weight:800; letter-spacing:.05em;
     font-size:clamp(1.4rem,3vw,2.4rem); color:rgba(255,255,255,.16);
@@ -1249,14 +1259,14 @@
       <div class="projects-inner">
         <h2 class="about-title projects-title">PORTFOLIO</h2>
         <div class="projects-grid">
-          <div class="project-box"><span class="proj-num">1</span></div>
-          <div class="project-box"><span class="proj-num">2</span></div>
-          <div class="project-box"><span class="proj-num">3</span></div>
-          <div class="project-box"><span class="proj-num">4</span></div>
-          <div class="project-box"><span class="proj-num">5</span></div>
-          <div class="project-box"><span class="proj-num">6</span></div>
-          <div class="project-box"><span class="proj-num">7</span></div>
-          <div class="project-box"><span class="proj-num">8</span></div>
+          <div class="project-item"><div class="project-box"><span class="proj-num">1</span></div><p class="project-label">URC 2027 ROVER</p></div>
+          <div class="project-item"><div class="project-box"><span class="proj-num">2</span></div><p class="project-label">3D AUXETIC METAMATERIALS</p></div>
+          <div class="project-item"><div class="project-box"><span class="proj-num">3</span></div><p class="project-label">8 BIT CPU</p></div>
+          <div class="project-item"><div class="project-box"><span class="proj-num">4</span></div><p class="project-label">AMATEUR ROCKET</p></div>
+          <div class="project-item"><div class="project-box"><span class="proj-num">5</span></div><p class="project-label">CUSTOM COMPUTER</p></div>
+          <div class="project-item"><div class="project-box"><span class="proj-num">6</span></div><p class="project-label">6</p></div>
+          <div class="project-item"><div class="project-box"><span class="proj-num">7</span></div><p class="project-label">7</p></div>
+          <div class="project-item"><div class="project-box"><span class="proj-num">8</span></div><p class="project-label">8</p></div>
         </div>
 
         <div class="timeline">
@@ -2156,7 +2166,7 @@ quat q_mul(quat a, quat b) {
     if (e.key === 'Escape' && achOverlay.classList.contains('open')) closeAch();
   });
   
-  function syncTrophy(){ trophy.hidden = (pageState !== 'home'); }
+  function syncTrophy(){ trophy.hidden = false; }
   document.querySelector('.btn[data-section="about"]').addEventListener('click', syncTrophy);
   document.querySelector('.btn[data-section="portfolio"]').addEventListener('click', syncTrophy);
   document.querySelector('.btn[data-section="contact"]').addEventListener('click', syncTrophy);
