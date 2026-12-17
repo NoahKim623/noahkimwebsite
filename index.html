@@ -355,7 +355,7 @@
     font-size:clamp(1rem,1.9vw,1.5rem); letter-spacing:.02em;
   }
   .year-body{ width:100%; min-height:34vh; }
-  #rocketpage{
+  #rocketpage, #roverpage{
     position:fixed; inset:0; z-index:2; overflow:hidden;
     opacity:0; visibility:hidden; pointer-events:none;
   }
@@ -398,6 +398,12 @@
   .rk-fig.rk-photo{ padding:0; }
   .rk-photo img{ border-radius:12px 12px 0 0; }
   .rk-photo figcaption{ padding:0 0 12px; }
+  .rk-dls.urc-dls{ display:flex; justify-content:center; }
+  .urc-dls .rk-dl{ width:min(100%,340px); }
+  .urc-grid{ --g:clamp(16px,2vw,28px); display:flex; flex-wrap:wrap; justify-content:center; gap:var(--g); }
+  .urc-grid > .rk-fig{ flex:0 0 calc((100% - 2 * var(--g)) / 3); min-width:0; }
+  @media (max-width:820px){ .urc-grid > .rk-fig{ flex-basis:calc((100% - var(--g)) / 2); } }
+  @media (max-width:480px){ .urc-grid > .rk-fig{ flex-basis:100%; } }
   .rk-fig a{ display:block; }
   .rk-fig img{ display:block; width:100%; height:auto; }
   .rk-fig figcaption{
@@ -1356,7 +1362,7 @@
       <div class="projects-inner">
         <h2 class="about-title projects-title">PORTFOLIO</h2>
         <div class="projects-grid">
-          <div class="project-item"><div class="project-box"><span class="proj-num">1</span></div><p class="project-label">URC 2027 ROVER</p></div>
+          <div class="project-item is-link" id="roverItem" role="button" tabindex="0" aria-label="Open the URC 2027 Rover project"><div class="project-box has-img"><img src="assets/urc/box.jpg" alt="Rover cycloidal drive assembly" /></div><p class="project-label">URC 2027 ROVER</p></div>
           <div class="project-item"><div class="project-box"><span class="proj-num">2</span></div><p class="project-label">3D AUXETICS</p></div>
           <div class="project-item"><div class="project-box"><span class="proj-num">3</span></div><p class="project-label">8 BIT CPU</p></div>
           <div class="project-item is-link" id="rocketItem" role="button" tabindex="0" aria-label="Open the Amateur Rocket project"><div class="project-box has-img"><img src="assets/rocket/box.jpg" alt="NK-L3-1 rocket model" /></div><p class="project-label">AMATEUR ROCKET</p></div>
@@ -1417,6 +1423,17 @@
         <h2 class="about-title rk-title">AMATEUR ROCKET</h2>
         <p class="year-sub">NK-L3-1 // Tripoli Level 3</p>
         <div class="rk-body"><figure class="rk-fig rk-photo"><a href="assets/rocket/photo.jpg" target="_blank" rel="noopener"><img src="assets/rocket/photo.jpg" alt="Amateur rocket test model" /></a><figcaption>Test model</figcaption></figure><div class="rk-stats"><div class="rk-stat"><span class="rk-sv">M1400</span><span class="rk-sl">Motor</span></div><div class="rk-stat"><span class="rk-sv">8,743 ft</span><span class="rk-sl">Apogee</span></div><div class="rk-stat"><span class="rk-sv">910 ft/s</span><span class="rk-sl">Max speed</span></div><div class="rk-stat"><span class="rk-sv">116.2 in</span><span class="rk-sl">Length</span></div><div class="rk-stat"><span class="rk-sv">40.1 lb</span><span class="rk-sl">Liftoff</span></div><div class="rk-stat"><span class="rk-sv">2.18 cal</span><span class="rk-sl">Stability</span></div><div class="rk-stat"><span class="rk-sv">88 ft/s</span><span class="rk-sl">Rail exit</span></div><div class="rk-stat"><span class="rk-sv">17.5 ft/s</span><span class="rk-sl">Landing</span></div></div><section class="rk-sec"><p class="about-tag rk-tag">// DRAWINGS</p><div class="rk-sheets"><a class="rk-sheet" href="assets/rocket/sheet-1.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-1.jpg" alt="Sheet 1: General assembly" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 1</span><span class="rk-sheet-name">General assembly</span></a><a class="rk-sheet" href="assets/rocket/sheet-2.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-2.jpg" alt="Sheet 2: Nose and upper airframe" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 2</span><span class="rk-sheet-name">Nose and upper airframe</span></a><a class="rk-sheet" href="assets/rocket/sheet-3.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-3.jpg" alt="Sheet 3: Av-bay" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 3</span><span class="rk-sheet-name">Av-bay</span></a><a class="rk-sheet" href="assets/rocket/sheet-4.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-4.jpg" alt="Sheet 4: Lower airframe and fin can" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 4</span><span class="rk-sheet-name">Lower airframe and fin can</span></a><a class="rk-sheet" href="assets/rocket/sheet-5.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-5.jpg" alt="Sheet 5: Fin" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 5</span><span class="rk-sheet-name">Fin</span></a><a class="rk-sheet" href="assets/rocket/sheet-6.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-6.jpg" alt="Sheet 6: Rings and bulkheads" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 6</span><span class="rk-sheet-name">Rings and bulkheads</span></a><a class="rk-sheet" href="assets/rocket/sheet-7.jpg" target="_blank" rel="noopener"><span class="rk-sheet-img"><img src="assets/rocket/sheet-7.jpg" alt="Sheet 7: Recovery wiring" loading="lazy" /></span><span class="rk-sheet-cap">Sheet 7</span><span class="rk-sheet-name">Recovery wiring</span></a></div></section><section class="rk-sec"><p class="about-tag rk-tag">// SIMULATION</p><div class="rk-figs"><figure class="rk-fig "><a href="assets/rocket/flight-profile.jpg" target="_blank" rel="noopener"><img src="assets/rocket/flight-profile.jpg" alt="Flight profile plots" loading="lazy" /></a><figcaption>Flight profile</figcaption></figure><div class="rk-figcol"><figure class="rk-fig "><a href="assets/rocket/thrust.jpg" target="_blank" rel="noopener"><img src="assets/rocket/thrust.jpg" alt="Thrust and ascent plots" loading="lazy" /></a><figcaption>Thrust and ascent</figcaption></figure><figure class="rk-fig "><a href="assets/rocket/stability.jpg" target="_blank" rel="noopener"><img src="assets/rocket/stability.jpg" alt="Stability plot" loading="lazy" /></a><figcaption>Stability</figcaption></figure></div></div><div class="rk-pair"><figure class="rk-fig "><a href="assets/rocket/wind.jpg" target="_blank" rel="noopener"><img src="assets/rocket/wind.jpg" alt="Wind case plots" loading="lazy" /></a><figcaption>Wind cases</figcaption></figure><figure class="rk-fig "><a href="assets/rocket/descent.jpg" target="_blank" rel="noopener"><img src="assets/rocket/descent.jpg" alt="Descent plots" loading="lazy" /></a><figcaption>Descent</figcaption></figure></div></section><section class="rk-sec"><p class="about-tag rk-tag">// FILES</p><div class="rk-dls"><a class="rk-dl" href="assets/rocket/NK_L3_Design_Document.pdf" download><span class="rk-dl-name">Design document</span><span class="rk-dl-sub">PDF</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Dimensioned_Drawings.pdf" download><span class="rk-dl-name">Drawings</span><span class="rk-dl-sub">PDF</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Rocket.ork" download><span class="rk-dl-name">OpenRocket model</span><span class="rk-dl-sub">.ork</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Rocket.step" download><span class="rk-dl-name">CAD model</span><span class="rk-dl-sub">STEP</span></a><a class="rk-dl" href="assets/rocket/NK_L3_Rocket_Fusion.zip" download><span class="rk-dl-name">Fusion 360 script</span><span class="rk-dl-sub">.zip</span></a><a class="rk-dl" href="assets/rocket/NK_L3_BOM.csv" download><span class="rk-dl-name">Bill of materials</span><span class="rk-dl-sub">CSV</span></a></div></section></div>
+      </div>
+    </div>
+  </section>
+  <section id="roverpage" aria-hidden="true">
+    <div class="rk-scrollbar" aria-hidden="true"><div class="rk-scrollbar-fill" id="rvScrollFill"></div></div>
+    <div class="rk-scroll" id="roverScroll">
+      <div class="rk-inner">
+        <p class="about-tag">// PORTFOLIO</p>
+        <h2 class="about-title rk-title">URC 2027 ROVER</h2>
+        <p class="year-sub">Stony Brook Robotics Team // CAD</p>
+        <div class="rk-body"><section class="rk-sec"><p class="about-tag rk-tag">// CYCLOIDAL DRIVE</p><div class="urc-grid"><figure class="rk-fig"><a href="assets/urc/cycloidal-drive-assembly.jpg" target="_blank" rel="noopener"><img src="assets/urc/cycloidal-drive-assembly.jpg" alt="Cycloidal drive assembly" loading="lazy" /></a><figcaption>Cycloidal drive assembly</figcaption></figure><figure class="rk-fig"><a href="assets/urc/cycloidal-disk.jpg" target="_blank" rel="noopener"><img src="assets/urc/cycloidal-disk.jpg" alt="Cycloidal disk" loading="lazy" /></a><figcaption>Cycloidal disk</figcaption></figure><figure class="rk-fig"><a href="assets/urc/cycloidal-face-plate.jpg" target="_blank" rel="noopener"><img src="assets/urc/cycloidal-face-plate.jpg" alt="Cycloidal face plate" loading="lazy" /></a><figcaption>Cycloidal face plate</figcaption></figure><figure class="rk-fig"><a href="assets/urc/cycloidal-housing.jpg" target="_blank" rel="noopener"><img src="assets/urc/cycloidal-housing.jpg" alt="Cycloidal housing" loading="lazy" /></a><figcaption>Cycloidal housing</figcaption></figure><figure class="rk-fig"><a href="assets/urc/eccentric-shaft.jpg" target="_blank" rel="noopener"><img src="assets/urc/eccentric-shaft.jpg" alt="Eccentric shaft" loading="lazy" /></a><figcaption>Eccentric shaft</figcaption></figure><figure class="rk-fig"><a href="assets/urc/roller-pins.jpg" target="_blank" rel="noopener"><img src="assets/urc/roller-pins.jpg" alt="Roller pins" loading="lazy" /></a><figcaption>Roller pins</figcaption></figure><figure class="rk-fig"><a href="assets/urc/output-shaft.jpg" target="_blank" rel="noopener"><img src="assets/urc/output-shaft.jpg" alt="Output shaft" loading="lazy" /></a><figcaption>Output shaft</figcaption></figure><figure class="rk-fig"><a href="assets/urc/output-shaft-pins.jpg" target="_blank" rel="noopener"><img src="assets/urc/output-shaft-pins.jpg" alt="Output shaft pins" loading="lazy" /></a><figcaption>Output shaft pins</figcaption></figure><figure class="rk-fig"><a href="assets/urc/output-shaft-bushing.jpg" target="_blank" rel="noopener"><img src="assets/urc/output-shaft-bushing.jpg" alt="Output shaft bushing" loading="lazy" /></a><figcaption>Output shaft bushing</figcaption></figure><figure class="rk-fig"><a href="assets/urc/output-shaft-shim.jpg" target="_blank" rel="noopener"><img src="assets/urc/output-shaft-shim.jpg" alt="Output shaft shim" loading="lazy" /></a><figcaption>Output shaft shim</figcaption></figure><figure class="rk-fig"><a href="assets/urc/pin-output-spacer.jpg" target="_blank" rel="noopener"><img src="assets/urc/pin-output-spacer.jpg" alt="Pin output spacer" loading="lazy" /></a><figcaption>Pin output spacer</figcaption></figure></div></section><section class="rk-sec"><p class="about-tag rk-tag">// ARM</p><div class="urc-grid"><figure class="rk-fig"><a href="assets/urc/base-plate.jpg" target="_blank" rel="noopener"><img src="assets/urc/base-plate.jpg" alt="Base plate" loading="lazy" /></a><figcaption>Base plate</figcaption></figure><figure class="rk-fig"><a href="assets/urc/base-bearing-support-plate.jpg" target="_blank" rel="noopener"><img src="assets/urc/base-bearing-support-plate.jpg" alt="Base bearing support plate" loading="lazy" /></a><figcaption>Base bearing support plate</figcaption></figure><figure class="rk-fig"><a href="assets/urc/base-motor-mounting-plate.jpg" target="_blank" rel="noopener"><img src="assets/urc/base-motor-mounting-plate.jpg" alt="Base motor mounting plate" loading="lazy" /></a><figcaption>Base motor mounting plate</figcaption></figure><figure class="rk-fig"><a href="assets/urc/base-motor-support-plate.jpg" target="_blank" rel="noopener"><img src="assets/urc/base-motor-support-plate.jpg" alt="Base motor support plate" loading="lazy" /></a><figcaption>Base motor support plate</figcaption></figure><figure class="rk-fig"><a href="assets/urc/base-spacer.jpg" target="_blank" rel="noopener"><img src="assets/urc/base-spacer.jpg" alt="Base spacer" loading="lazy" /></a><figcaption>Base spacer</figcaption></figure><figure class="rk-fig"><a href="assets/urc/first-stage-bar-1.jpg" target="_blank" rel="noopener"><img src="assets/urc/first-stage-bar-1.jpg" alt="First stage bar 1" loading="lazy" /></a><figcaption>First stage bar 1</figcaption></figure><figure class="rk-fig"><a href="assets/urc/first-stage-bar-2.jpg" target="_blank" rel="noopener"><img src="assets/urc/first-stage-bar-2.jpg" alt="First stage bar 2" loading="lazy" /></a><figcaption>First stage bar 2</figcaption></figure><figure class="rk-fig"><a href="assets/urc/first-stage-bar-2-bearing-support.jpg" target="_blank" rel="noopener"><img src="assets/urc/first-stage-bar-2-bearing-support.jpg" alt="First stage bar 2 bearing support" loading="lazy" /></a><figcaption>First stage bar 2 bearing support</figcaption></figure><figure class="rk-fig"><a href="assets/urc/first-stage-bar-spacer.jpg" target="_blank" rel="noopener"><img src="assets/urc/first-stage-bar-spacer.jpg" alt="First stage bar spacer" loading="lazy" /></a><figcaption>First stage bar spacer</figcaption></figure><figure class="rk-fig"><a href="assets/urc/second-stage-bar-1.jpg" target="_blank" rel="noopener"><img src="assets/urc/second-stage-bar-1.jpg" alt="Second stage bar 1" loading="lazy" /></a><figcaption>Second stage bar 1</figcaption></figure></div></section><section class="rk-sec"><p class="about-tag rk-tag">// DRIVETRAIN</p><div class="urc-grid"><figure class="rk-fig"><a href="assets/urc/pulley-15t.jpg" target="_blank" rel="noopener"><img src="assets/urc/pulley-15t.jpg" alt="15T module rotation pulley" loading="lazy" /></a><figcaption>15T module rotation pulley</figcaption></figure><figure class="rk-fig"><a href="assets/urc/pulley-16t.jpg" target="_blank" rel="noopener"><img src="assets/urc/pulley-16t.jpg" alt="16T wheel driving pulley" loading="lazy" /></a><figcaption>16T wheel driving pulley</figcaption></figure><figure class="rk-fig"><a href="assets/urc/pulley-26t.jpg" target="_blank" rel="noopener"><img src="assets/urc/pulley-26t.jpg" alt="26T module rotation pulley" loading="lazy" /></a><figcaption>26T module rotation pulley</figcaption></figure><figure class="rk-fig"><a href="assets/urc/pulley-38t.jpg" target="_blank" rel="noopener"><img src="assets/urc/pulley-38t.jpg" alt="38T module rotation pulley" loading="lazy" /></a><figcaption>38T module rotation pulley</figcaption></figure><figure class="rk-fig"><a href="assets/urc/motor-standoff.jpg" target="_blank" rel="noopener"><img src="assets/urc/motor-standoff.jpg" alt="Module rotation motor standoff" loading="lazy" /></a><figcaption>Module rotation motor standoff</figcaption></figure><figure class="rk-fig"><a href="assets/urc/rocker-center-flange-mount.jpg" target="_blank" rel="noopener"><img src="assets/urc/rocker-center-flange-mount.jpg" alt="Rocker center flange mount" loading="lazy" /></a><figcaption>Rocker center flange mount</figcaption></figure><figure class="rk-fig"><a href="assets/urc/rocker-flange-clamp-plate.jpg" target="_blank" rel="noopener"><img src="assets/urc/rocker-flange-clamp-plate.jpg" alt="Rocker flange clamp plate" loading="lazy" /></a><figcaption>Rocker flange clamp plate</figcaption></figure></div></section><section class="rk-sec"><p class="about-tag rk-tag">// SENSORS</p><div class="urc-grid"><figure class="rk-fig"><a href="assets/urc/antenna.jpg" target="_blank" rel="noopener"><img src="assets/urc/antenna.jpg" alt="Antenna" loading="lazy" /></a><figcaption>Antenna</figcaption></figure></div></section><section class="rk-sec"><p class="about-tag rk-tag">// FILES</p><div class="rk-dls urc-dls"><a class="rk-dl" href="https://github.com/sbroboticsteam/URC-CAD" target="_blank" rel="noopener"><span class="rk-dl-name">Source CAD</span><span class="rk-dl-sub">GitHub</span></a></div></section></div>
       </div>
     </div>
   </section>
@@ -1779,6 +1796,7 @@ quat q_mul(quat a, quat b) {
   const backBtn   = document.getElementById('backBtn');
   const yearPage  = document.getElementById('yearpage');
   const rocketPage = document.getElementById('rocketpage');
+  const roverPage = document.getElementById('roverpage');
   const yearTitle = document.getElementById('yearTitle');
   const yearSub   = document.getElementById('yearSub');
   let yearShown = null;
@@ -1810,10 +1828,10 @@ quat q_mul(quat a, quat b) {
   function setCrumb(s){
     const on = s !== 'home';
     crumbSep.hidden = !on; crumbLeaf.hidden = !on;
-    const parent = (s === 'year' || s === 'project') ? 'projects' : null;
+    const parent = (s === 'year' || s === 'project' || s === 'rover') ? 'projects' : null;
     crumbMid.hidden = !parent; crumbSep2.hidden = !parent;
     if (parent) crumbMid.textContent = CRUMB_LABELS[parent];
-    if (on) crumbLeaf.textContent = s === 'year' ? (yearShown || 'Year') : s === 'project' ? 'Amateur Rocket' : CRUMB_LABELS[s];
+    if (on) crumbLeaf.textContent = s === 'year' ? (yearShown || 'Year') : s === 'project' ? 'Amateur Rocket' : s === 'rover' ? 'URC 2027 Rover' : CRUMB_LABELS[s];
     if (backBtn) backBtn.classList.toggle('is-on', on);
     recordNav(s);
   }
@@ -1821,7 +1839,7 @@ quat q_mul(quat a, quat b) {
   const CRUMB_LABELS = { about:'About', projects:'Portfolio', contact:'Contact' };
 
   function crumbUp(){
-    if (busy || (pageState !== 'year' && pageState !== 'project')) return;
+    if (busy || (pageState !== 'year' && pageState !== 'project' && pageState !== 'rover')) return;
     navBack = true;
     if (navStack[navStack.length - 1] === 'projects') navStack.pop();
     crossTo('projects');
@@ -1853,12 +1871,15 @@ quat q_mul(quat a, quat b) {
     } else if (state === 'project'){
       const rs = rocketPage.querySelector('.rk-scroll'); if (rs) rs.scrollTop = 0;
       if (window.__rkScrollUpdate) window.__rkScrollUpdate();
+    } else if (state === 'rover'){
+      const vs = roverPage.querySelector('.rk-scroll'); if (vs) vs.scrollTop = 0;
+      if (window.__rvScrollUpdate) window.__rvScrollUpdate();
     }
   }
 
   function crossTo(next){
     if (busy || next === pageState || next === 'home') return;
-    const pages = { about: about, projects: projects, contact: contact, year: yearPage, project: rocketPage };
+    const pages = { about: about, projects: projects, contact: contact, year: yearPage, project: rocketPage, rover: roverPage };
     const from = pages[pageState], to = pages[next];
     if (!from || !to) return;
     pageState = next; setCrumb(next); syncTrophy();
@@ -1895,6 +1916,11 @@ quat q_mul(quat a, quat b) {
   function goProject(){
     if (busy || pageState !== 'projects') return;
     crossTo('project');
+  }
+
+  function goRover(){
+    if (busy || pageState !== 'projects') return;
+    crossTo('rover');
   }
 
   function goBack(){
@@ -2080,7 +2106,7 @@ quat q_mul(quat a, quat b) {
 
   function goHome(){
     if (pageState === 'home' || busy) return;
-    const active = { projects: projects, contact: contact, year: yearPage, project: rocketPage }[pageState] || about;
+    const active = { projects: projects, contact: contact, year: yearPage, project: rocketPage, rover: roverPage }[pageState] || about;
     pageState = 'home'; setCrumb('home');
     stopSlides();
     active.setAttribute('aria-hidden','true'); active.style.pointerEvents = 'none';
@@ -2128,6 +2154,9 @@ quat q_mul(quat a, quat b) {
   const rocketItem = document.getElementById('rocketItem');
   rocketItem.addEventListener('click', goProject);
   rocketItem.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); goProject(); } });
+  const roverItem = document.getElementById('roverItem');
+  roverItem.addEventListener('click', goRover);
+  roverItem.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); goRover(); } });
   
   const aboutScroll = document.getElementById('aboutScroll');
   const dots = Array.from(document.querySelectorAll('#dots .dot'));
@@ -2521,10 +2550,10 @@ quat q_mul(quat a, quat b) {
   })();
   
   
-  (function(){
-    const sc = document.getElementById('rocketScroll');
-    const fill = document.getElementById('rkScrollFill');
-    const bar = document.querySelector('.rk-scrollbar');
+  function wireScroll(scId, fillId, barSel, key){
+    const sc = document.getElementById(scId);
+    const fill = document.getElementById(fillId);
+    const bar = document.querySelector(barSel);
     if (!sc || !fill) return;
     let tick = false;
     function update(){
@@ -2545,9 +2574,11 @@ quat q_mul(quat a, quat b) {
       });
     }
     window.addEventListener('resize', update);
-    window.__rkScrollUpdate = update;
+    window[key] = update;
     update();
-  })();
+  }
+  wireScroll('rocketScroll', 'rkScrollFill', '#rocketpage .rk-scrollbar', '__rkScrollUpdate');
+  wireScroll('roverScroll', 'rvScrollFill', '#roverpage .rk-scrollbar', '__rvScrollUpdate');
   
   (function(){
     const track = document.getElementById('tlTrack');
