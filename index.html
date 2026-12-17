@@ -2334,7 +2334,6 @@ quat q_mul(quat a, quat b) {
       { icon:'KLR', title:'Kevin Lucas Romano' },
       { icon:'NB',  title:'Nick Beirne' },
       { icon:'SD',  title:'Silas Dorsky' },
-      { icon:'TZ',  title:'Tianyi Zhang' },
     ].sort((a, b) => a.title.toLowerCase().localeCompare(b.title.toLowerCase()));
 
     const eggOverlay = document.getElementById('eggOverlay');
@@ -2651,22 +2650,10 @@ quat q_mul(quat a, quat b) {
     title.addEventListener('focus', () => requestAnimationFrame(caretToEnd));
     title.addEventListener('input', () => unlockAch('custom-domain'));
     
-    const TIANYI_LINKS = [
-      'https://en.wikipedia.org/wiki/Skiing',
-      'https://en.wikipedia.org/wiki/J%C3%A4germeister',
-      'https://en.wikipedia.org/wiki/Adirondack_Mountains',
-      'https://en.wikipedia.org/wiki/M%26M%27s_World',
-      'https://en.wikipedia.org/wiki/Terraria',
-    ];
     title.addEventListener('keydown', (e) => {
       if (e.key === 'Enter'){
         e.preventDefault();
         const typed = title.textContent.trim().toLowerCase();
-        if (typed === 'tianyi_zhang'){
-          const url = TIANYI_LINKS[Math.floor(Math.random() * TIANYI_LINKS.length)];
-          window.location.href = url;
-          return;
-        }
         if (typed === 'anthony_diresta'){
           title.blur();
           if (window.__summonAnthony) window.__summonAnthony();
