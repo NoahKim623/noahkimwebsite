@@ -639,11 +639,11 @@
   
   .flight-grid{ display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:clamp(26px,4vw,78px); }
   .img-col{ display:flex; flex-direction:column; gap:clamp(26px,3.4vw,52px); }
-  .flight-text{ justify-self:center; text-align:center; max-width:34em; }
+  .flight-text{ justify-self:stretch; width:100%; text-align:center; max-width:34em; margin-inline:auto; container-type:inline-size; }
   .flight-text .about-tag{ text-align:center; }
   .flight-body{
     font-family:var(--mono); color:#d4d4d4;
-    font-size:clamp(1.02rem,1.9vw,1.6rem); line-height:1.62; letter-spacing:.01em;
+    font-size:clamp(.8rem,5.3cqw,1.6rem); line-height:1.62; letter-spacing:.01em; white-space:nowrap;
   }
   .flight-body + .flight-body{ margin-top:1em; }
   .imgcard{
@@ -1312,8 +1312,9 @@
           </div>
           <div class="flight-text">
             <p class="about-tag">// SECTION 03</p>
-            <p class="flight-body">I've always loved engineering because it provides me a technical challenge.</p>
-            <p class="flight-body">Rocketry especially. I really like making big things fly.</p>
+            <p class="flight-body">I've always loved engineering.</p>
+            <p class="flight-body">Especially rocketry.</p>
+            <p class="flight-body">I like making big things fly.</p>
           </div>
           <div class="img-col">
             <button class="imgcard" type="button" aria-label="Photo deck 3, click to send the top photo behind">
@@ -1331,7 +1332,7 @@
             <div class="imgslot imgslot-full"><span class="ph">01</span></div>
             <div class="personal-text">
               <p class="about-tag">// SECTION 04</p>
-              <p>That being said, I still hold my personal life to high regard.</p>
+              <p>Design, simulation, execution, and optimization makes my world go round.</p>
             </div>
           </div>
         </div>
