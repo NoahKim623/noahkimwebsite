@@ -404,7 +404,8 @@
     margin-top:12px; font-family:var(--mono); color:#444; text-align:center;
     font-size:clamp(.7rem,.95vw,.85rem); letter-spacing:.02em;
   }
-  .rk-figs{ display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:clamp(16px,2vw,28px); align-items:start; }
+  .rk-figs{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(16px,2vw,28px); align-items:stretch; }
+  .rk-figs > .rk-fig{ display:flex; flex-direction:column; justify-content:center; }
   .rk-pair{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(16px,2vw,28px); align-items:start; }
   .rk-figcol{ display:flex; flex-direction:column; gap:clamp(16px,2vw,28px); }
   .rk-sheets{ display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(28px,4.4vh,52px); }
